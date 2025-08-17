@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+header {
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.img-box {
+    cursor: pointer;
+}
+
+img.nav-logo {
+  max-width: 103px;
+  width: 100%;
+}
+
+.custom-navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar {
+  padding: 0 !important;
+}
+
+.navbar-toggler:focus {
+box-shadow: unset;
+}
+
+
+.navbar-expand-lg .navbar-collapse.show {
+  display: flex;
+  flex-basis: auto;
+  justify-content: space-around;
+}
+
+.offcanvas-body {
+    justify-content: space-around;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 45px;
+  font-family: "Poppins";
+  white-space: nowrap;
+}
+
+a.nav-link {
+  color: #212832;
+}
+
+.nav-item {
+  max-width: 102px;
+  width: 100%;
+  height: 40px;
+  font-size: clamp(14px, 1.5vw, 16px);
+  text-align: center;
+}
+
+.nav-item :hover {
+  color: #4d5f77;
+}
+
+a.nav-link.login {
+  border: 1px solid grey;
+  border-radius: 3px;
+}
+
+a.nav-link.signup {
+  color: #ffff;
+  background-color: #18134b;
+
+  border: 1px solid grey;
+  border-radius: 3px;
+}
+
+a.nav-link.login:hover {
+  color: #ffffff;
+  background-color: #18134b;
+  border: 1px solid grey;
+}
+
+a.nav-link.signup:hover {
+  color: #18134b;
+  border: 1px solid grey;
+  background-color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .custom-navbar-container {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    width: 100%;
+  }
+
+
+  .offcanvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: end!important;
+}
+ 
+  .navbar-links {
+    display: flex;
+    gap: 0;
+    /* margin: 20px 0; */
+    justify-content: center;
+    align-items: center;
+  }
+
+  li.nav-item.log {
+    margin-bottom: 7px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+
+.custom-navbar-container {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    width: 100%;
+  }
+
+
+  .offcanvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: end!important;
+}
+
+
+.navbar-links {
+    gap: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}

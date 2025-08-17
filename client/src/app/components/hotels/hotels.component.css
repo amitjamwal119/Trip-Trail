@@ -1,0 +1,269 @@
+.hotels {
+  margin-top: 88px;
+}
+
+.hotels-head-outer {
+  /* max-width: 902px; */
+  width: 100%;
+  height: 400px;
+  background-image: url("../../../assets/hotels-assets/Hero_head-img.png");
+  background-size: cover;
+}
+
+.input-box {
+  display: flex;
+  gap: 20px;
+}
+
+.where-to {
+  /* font-size: clamp(18px, 1.736vw, 25px); */
+  padding: 8px;
+  border-radius: 5px;
+  font-size: clamp(14px, 1.5vw, 16px);
+  color: #39425d;
+  border: none;
+  font-family: "Montserrat";
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid grey;
+}
+
+
+/* Guest toggle start */
+.guests-details {
+  max-width: 300px;
+  width: 100%;
+}
+
+.guest-display {
+  max-width: 28px;
+    width: 100%;
+    text-align: center;
+    border: none;
+      font-size: clamp(16px, 1.39vw, 20px);
+}
+
+.negative, .positive {
+font-size: clamp(16px, 1.39vw, 20px);    
+padding: 3px;
+    border: 1px solid grey;
+    font-family: "Montserrat";
+    width: 30px;
+}
+
+.negative {
+      border-radius: 50%;}
+
+.positive {
+      border-radius: 50%;}
+
+.another-room {
+  border: none;
+  color: #2196f3;
+}
+
+
+
+
+/* Guest toggle end */
+
+
+
+
+
+
+
+
+
+
+.hotels-head-inner,
+.text-center,
+.input-box,
+form {
+  background: transparent;
+}
+
+button.search-btn {
+  font-size: clamp(18px, 1.736vw, 25px);
+  padding: 7px;
+  font-family: "Open Sans";
+  color: #ffffff;
+  border-radius: 5px;
+  border: none;
+  background-color: #f1a501;
+}
+
+.hotel-head {
+  font-family: "Volkhov";
+  font-weight: bold;
+  color: #18134b;
+  font-size: clamp(24px, 3.125vw, 45px);
+}
+
+.hotels-list-outer {
+  /* max-width: 902px; */
+  width: 100%;
+  /* border: 1px solid grey; */
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px,
+    rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px,
+    rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+  overflow: hidden;
+}
+
+.hotels-list-outer:hover {
+  border: none;
+}
+
+.hotel-view {
+  max-width: 291px;
+  width: 100%;
+  position: relative;
+}
+
+/* Carousel edits start */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: grey;
+}
+
+swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+swiper-slide {
+  background-position: center;
+  background-size: cover;
+}
+
+swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-button {
+  border: 1px solid grey;
+  border-radius: 50%;
+  overflow: hidden;
+  padding: 5px;
+  opacity: 0.5;
+}
+
+.swiper-button:hover {
+  opacity: 1;
+}
+
+.swiper-prev {
+  left: 3%;
+  top: 45%;
+  position: absolute;
+  z-index: 5;
+}
+
+.swiper-next {
+  right: 3%;
+  top: 45%;
+  position: absolute;
+  z-index: 5;
+}
+
+svg.up {
+  transform: rotate(180deg);
+}
+.hotel-title {
+  font-weight: 600;
+  font-size: clamp(18px, 1.736vw, 25px);
+  font-family: "volkhov";
+  color: #14183e;
+  line-height: 1.3;
+}
+.hotels-head-inner {
+  position: relative;
+}
+
+.guests-details {
+  position: absolute;
+  right: 13%;
+  top: 103%;
+}
+
+.hotel-description {
+  color: #5e6282;
+  font-family: poppins;
+  font-size: clamp(14px, 1.5vw, 16px);
+  margin-bottom: 0 !important;
+}
+
+.hotel-location {
+  font-family: "poppins";
+  font-weight: 500;
+}
+
+.hotel-price {
+  font-size: clamp(18px, 1.736vw, 25px);
+  font-weight: 500;
+}
+
+button.book-btn {
+  padding: 5px;
+  /* border: 1px solid grey; */
+  border-radius: 5px;
+  font-family: "Open Sans";
+  color: #ffffff;
+  border: none;
+  font-family: poppins;
+  font-size: 16px;
+  background-color: #2196f3;
+  line-height: 2;
+  display: inline-block;
+  white-space: no-wrap;
+}
+
+/* Carousel edits end*/
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .input-box {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hotel-head {
+    color: #4d497b;
+  }
+
+  .hotel-view {
+    max-width: unset;
+    width: 100%;
+  }
+
+  .hotels-head-inner {
+    width: 70%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .input-box {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hotel-view {
+    max-width: unset;
+    width: 100%;
+    /* height: 300px; */
+  }
+
+  .hotels-head-inner {
+    width: 70%;
+  }
+}

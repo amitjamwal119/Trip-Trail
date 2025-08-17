@@ -1,0 +1,190 @@
+.flights {
+  margin-top: 120px;
+}
+.flights-head {
+  font-size: clamp(28px, 3.47vw, 50px);
+  font-family: "Volkhov";
+  font-weight: bold;
+  color: #18134b;
+}
+
+.flight-destination {
+  font-size: clamp(14px, 1.5vw, 16px);
+  padding: 5px 0px 5px 5px;
+  border-radius: 5px;
+  font-family: "Montserrat";
+}
+
+button.passengers {
+    border-radius: 5px;
+    font-size: 15px;
+    padding: 9px;
+    border: 1px solid grey;
+}
+
+button.search-btn {
+  border-radius: 5px;
+  font-size: 15px;
+  padding: 9px;
+  font-weight: 500;
+  font-family: "Open Sans";
+  background-color: #2196f3;
+  /* background-image: linear-gradient(#6652be, #573ec7); */
+  color: #ffffff;
+  border: none;
+}
+
+input[type="date"] {
+  border-radius: 5px;
+  padding: 0 5px;
+  font-family: "Montserrat";
+}
+
+.booking-outer {
+  /* border: 1px solid grey; */
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.bookings-inner {
+    position: relative;
+    flex-wrap: wrap;
+}
+
+.passenger-details {
+  position: absolute;
+  right: 5%;
+  top: 100%;
+  max-width: 270px;
+  width: 100%;
+  border: 1px solid grey;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+/*  */
+.details-title {
+  font-family: "Montserrat";
+  font-weight: 500;
+  font-size: clamp(14px, 1.5vw, 16px);
+  color: #000000;
+}
+
+p.passenger-title {
+  margin-bottom: 0;
+  font-family: "Montserrat";
+  color: #000000;
+}
+
+p.passenger-age {
+  margin-bottom: 0;
+  font-family: "Montserrat";
+}
+
+.adult-display,
+.children-display,
+.infants-display {
+  max-width: 30px;
+  text-align: center;
+  border-top: 1px solid grey;
+  border-bottom: 1px solid grey;
+}
+
+button.negative {
+  font-size: clamp(16px, 1.39vw, 20px);
+  padding: 5px;
+  border: 1px solid grey;
+  border-radius: 5px 0 0 5px;
+  font-family: "Montserrat";
+
+  width: 30px;
+}
+
+button.positive {
+  font-size: clamp(16px, 1.39vw, 20px);
+  padding: 5px;
+  border: 1px solid grey;
+  border-radius: 0 5px 5px 0;
+  font-family: "Montserrat";
+
+  width: 30px;
+}
+
+.deals-inner.d-flex.justify-content-between {
+  border-bottom: 1px solid grey;
+  font-family: "poppins";
+}
+
+.deals-title {
+  font-size: clamp(24px, 2.78vw, 40px);
+  font-family: "Volkhov";
+  font-weight: bold;
+  color: #18134b;
+}
+
+.deal-title {
+  font-size: clamp(16px, 1.39vw, 20px);
+  font-weight: 500;
+}
+
+p.center-txt {
+  font-size: clamp(14px, 1.5vw, 16px);
+}
+
+strong.center-price {
+  font-size: clamp(20px, 2.08vw, 30px);
+  color: #ef6614;
+}
+
+.deal-price-box {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  gap: 5px;
+}
+
+button.booknow-btn {
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-family: "Open Sans";
+  background-color: #2196f3;
+  /* background-image: linear-gradient(#FF946D, #FF7D68); */
+  color: #ffffff;
+  border: none;
+}
+
+
+@media (max-width: 767px) {
+
+
+.container {
+    max-width: 767px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .m-3 {
+    margin: unset!important;
+  }
+.bookings-inner {
+    position: relative;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.deals-inner.d-flex.justify-content-between {
+    border-bottom: 1px solid grey;
+    font-family: "poppins";
+    margin: 0 15px;
+}
+
+}
+
+
+@media (min-width: 768px) and (max-width: 992px) {
+  .m-3 {
+    margin: unset!important;
+}
+}

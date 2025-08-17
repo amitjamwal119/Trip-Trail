@@ -1,0 +1,120 @@
+<section class="hotels">
+    <div class="hotels-head-main d-flex justify-content-center align-items-center">
+        <div class="hotels-head-outer d-flex justify-content-center align-items-center">
+            <div class="hotels-head-inner">
+                <h1 class="hotel-head text-center mb-3">Where to next?</h1>
+
+                <form action="">
+                    <div class="input-box">
+
+                        <input type="text" name="" placeholder="Where to?" class="where-to">
+                        <input type="date" name="" id="">
+                        <input type="date" name="" id="">
+                        <button class="guests-btn" (click)=handleGuestDetails($event)>Guests &
+                            Rooms<span></span></button>
+                        <div class="guests-details border border-dark p-3">
+                            <!-- *ngIf="isVisible" -->
+                            <p class="text-center mb-0">Guests Details</p>
+
+                            <div class="room-details d-flex justify-content-between align-items-center mb-3">
+                                <div class="guest-type">
+                                    <p class="guest-title mb-0">Adults</p>
+                                    <p class="mb-0">18+</p>
+                                </div>
+                                <div class="guest-counter">
+                                    <button type="button" class="negative" [disabled]="false" (click) = "handleAdultDecrement()">-</button>
+                                    <input type="text" class="guest-display" disabled [value]="totalAdults" *ngIf = "totalAdults">
+                                    <button type="button" class="positive" [disabled]="false" (click) = "handleAdultIncrement()">+</button>
+                                </div>
+                            </div>
+                            <div class="room-details d-flex justify-content-between align-items-center mb-3">
+                                <div class="guest-type">
+                                    <p class="guest-title mb-0">Children</p>
+                                    <p class="mb-0">0-17</p>
+                                </div>
+                                <div class="guest-counter">
+                                    <button type="button" class="negative" [disabled]="false" (click) = "handleChildDecrement()">-</button>
+                                    <input type="text" class="guest-display" disabled name="" [value]="totalChildren"  *ngIf = "totalChildren >= 0">
+                                    <button type="button" class="positive" [disabled]="false" (click) = "handleChildIncrement()">+</button>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end"> 
+                                <button class="another-room">Add Another Room</button>
+                            </div>
+
+
+                        </div>
+                        <button type="submit" class="search-btn">Search</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+@for(hotel of hotels;track hotel.hotel_id; let i = $index) {
+<section class="hotels-list">
+    <div class="container">
+        <!-- 1 -->
+        <div class="hotels-list-item mb-4">
+            <div class="hotels-list-outer">
+                <div class="row">
+                    <!-- Carousel -->
+
+                    <div class="col-lg-4 d-flex justify-content-lg-start justify-content-md-center">
+                        <div class="hotel-view">
+                            <swiper-container class="mySwiper" space-between="30" effect="fade" navigation="true"
+                                autoplay-delay="2500" slidesPerView="3" autoplay-disable-on-interaction="false"
+                                effect="fade" navigation-next-el=".swiper-next" navigation-prev-el=".swiper-prev"
+                                loop="true">
+                                <swiper-slide>
+                                    <img [src]="hotel.img1_url" />
+                                </swiper-slide>
+                                <swiper-slide>
+                                    <img [src]="hotel.img2_url" />
+                                </swiper-slide>
+                                <swiper-slide>
+                                    <img [src]="hotel.img3_url" />
+                                </swiper-slide>
+
+                            </swiper-container>
+                            <div class="swiper-button swiper-prev"><svg class="up" xmlns="http://www.w3.org/2000/svg"
+                                    width="24" height="24">
+                                    <path
+                                        d="M7.293 4.707 14.586 12l-7.293 7.293 1.414 1.414L17.414 12 8.707 3.293 7.293 4.707z" />
+                                </svg></div>
+                            <div class="swiper-button swiper-next"><svg class="down" xmlns="http://www.w3.org/2000/svg"
+                                    width="24" height="24">
+                                    <path
+                                        d="M7.293 4.707 14.586 12l-7.293 7.293 1.414 1.414L17.414 12 8.707 3.293 7.293 4.707z" />
+                                </svg></div>
+                        </div>
+                    </div>
+                    <!-- Details -->
+                    <div class="col-lg-6 col-sm-12 ps-lg-0 p-3 mt-3 mt-lg-0 d-flex justify-content-center">
+                        <div class="hotel-details">
+                            <p class="hotel-title text-lg-start text-center">{{hotel.hotel_name}}</p>
+                            <p
+                                class="hotel-location d-flex justify-content-lg-start justify-content-md-center align-items-center">
+                                <i class="fa-solid fa-location-dot me-2"></i>{{hotel.hotel_location}}
+                            </p>
+                            <p class="hotel-description px-5 px-lg-0">Luxurious stay 15 mins from Delhi Airport, next to
+                                Ambience Mall, and close to DLF & Aerocity. Comfort and convenience await.</p>
+                        </div>
+                    </div>
+                    <!-- Button -->
+                    <div class="col d-flex justify-content-lg-center justify-content-center align-items-center">
+                        <button class="book-btn mb-3 mb-lg-0" (click)="getHotelDetails(hotel)">Check Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+}

@@ -1,0 +1,110 @@
+<section id="hotel-details">
+    <div class="container">
+
+        <div class="row">
+            <p class="hotel-title">{{hotel.hotel_name}}</p>
+            <div class="col-lg-8 d-flex justify-content-start align-items-center">
+
+                <div class="hotel-visuals">
+                    <swiper-container style="--swiper-navigation-color: #fff; --swiper-pagination-color: #fff"
+                        class="mySwiper" thumbs-swiper=".mySwiper2" space-between="10">
+                        <swiper-slide>
+                            <img [src]="hotel.img1_url" alt="img">
+                        </swiper-slide>
+                        <swiper-slide>
+                            <img [src]="hotel.img2_url" alt="img">
+
+                        </swiper-slide>
+                        <swiper-slide>
+                            <img [src]="hotel.img3_url" alt="img">
+
+                        </swiper-slide>
+
+                    </swiper-container>
+
+                    <swiper-container class="mySwiper2" space-between="10" slides-per-view="4" free-mode="true"
+                        watch-slides-progress="true">
+                        <swiper-slide>
+                            <img [src]="hotel.img1_url" alt="img">
+                        </swiper-slide>
+                        <swiper-slide>
+                            <img [src]="hotel.img2_url" alt="img">
+
+                        </swiper-slide>
+                        <swiper-slide>
+                            <img [src]="hotel.img3_url" alt="img">
+
+                        </swiper-slide>
+
+
+                    </swiper-container>
+
+                </div>
+                <div class="col-lg-8">
+
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="pricing-box">
+
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <p class="hotel-description">{{hotel.hotel_description}}</p>
+                <p class="location"><span class="location-area"><svg xmlns="http://www.w3.org/2000/svg" class="location"
+                            viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path
+                                d="M18.364 17.364L12 23.7279L5.63604 17.364C2.12132 13.8492 2.12132 8.15076 5.63604 4.63604C9.15076 1.12132 14.8492 1.12132 18.364 4.63604C21.8787 8.15076 21.8787 13.8492 18.364 17.364ZM12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13Z">
+                            </path>
+                        </svg></span>{{hotel.hotel_location}}</p>
+                <p class="aminities-title">Amenities</p>
+                <ul class="amenities-list list-unstyled d-flex justify-content-between">
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M0.689453 6.99659C3.78027 4.49704 7.71526 3 11.9999 3C16.2845 3 20.2195 4.49704 23.3104 6.99659L21.4253 9.33049C18.8496 7.24753 15.5704 6 11.9999 6C8.42937 6 5.15021 7.24753 2.57453 9.33049L0.689453 6.99659ZM3.83124 10.8864C6.0635 9.08119 8.90544 8 11.9999 8C15.0944 8 17.9363 9.08119 20.1686 10.8864L18.2835 13.2203C16.5664 11.8317 14.3803 11 11.9999 11C9.61954 11 7.43344 11.8317 5.71632 13.2203L3.83124 10.8864ZM6.97304 14.7763C8.34673 13.6653 10.0956 13 11.9999 13C13.9042 13 15.6531 13.6653 17.0268 14.7763L15.1417 17.1102C14.2831 16.4158 13.1901 16 11.9999 16C10.8097 16 9.71667 16.4158 8.85811 17.1102L6.97304 14.7763ZM10.1148 18.6661C10.63 18.2495 11.2858 18 11.9999 18C12.714 18 13.3698 18.2495 13.885 18.6661L11.9999 21L10.1148 18.6661Z">
+                                </path>
+                            </svg></span> Free wifi</li>
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M21 8C22.1046 8 23 8.89543 23 10V14C23 15.1046 22.1046 16 21 16H19.9381C19.446 19.9463 16.0796 23 12 23V21C15.3137 21 18 18.3137 18 15V9C18 5.68629 15.3137 3 12 3C8.68629 3 6 5.68629 6 9V16H3C1.89543 16 1 15.1046 1 14V10C1 8.89543 1.89543 8 3 8H4.06189C4.55399 4.05369 7.92038 1 12 1C16.0796 1 19.446 4.05369 19.9381 8H21ZM7.75944 15.7849L8.81958 14.0887C9.74161 14.6662 10.8318 15 12 15C13.1682 15 14.2584 14.6662 15.1804 14.0887L16.2406 15.7849C15.0112 16.5549 13.5576 17 12 17C10.4424 17 8.98882 16.5549 7.75944 15.7849Z">
+                                </path>
+                            </svg></span> 24hrs front-desk</li>
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M11.9498 7.94975L10.5356 9.36396L8.00079 6.828L8.00004 20H6.00004L6.00079 6.828L3.46451 9.36396L2.05029 7.94975L7.00004 3L11.9498 7.94975ZM21.9498 16.0503L17 21L12.0503 16.0503L13.4645 14.636L16.0008 17.172L16 4H18L18.0008 17.172L20.5356 14.636L21.9498 16.0503Z">
+                                </path>
+                            </svg></span> Elevator/lift</li>
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M11 19V13.8889L3 5V3H21V5L13 13.8889V19H18V21H6V19H11ZM7.49073 7H16.5093L18.3093 5H5.69072L7.49073 7Z">
+                                </path>
+                            </svg></span> Lobby lounge</li>
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M3.92887 4.92896L5.34315 6.34323C3.89543 7.79094 3 9.79094 3 12.0001C3 14.2092 3.89543 16.2092 5.34315 17.6569L3.92887 19.0712C2.11925 17.2616 1 14.7616 1 12.0001C1 9.23858 2.11925 6.73858 3.92887 4.92896ZM20.0711 4.92896C21.8808 6.73858 23 9.23858 23 12.0001C23 14.7616 21.8808 17.2616 20.0711 19.0712L18.6569 17.6569C20.1046 16.2092 21 14.2092 21 12.0001C21 9.79145 20.105 7.79186 18.6579 6.34423L20.0711 4.92896ZM13 5.00008V11.0001H16L11 19.0001V13.0001H8L13 5.00008ZM6.75736 7.75744L8.17157 9.17165C7.44771 9.89551 7 10.8955 7 12.0001C7 13.1046 7.44771 14.1046 8.17157 14.8285L6.75736 16.2427C5.67157 15.1569 5 13.6569 5 12.0001C5 10.3432 5.67157 8.84323 6.75736 7.75744ZM17.2436 7.75842C18.3288 8.84413 19 10.3437 19 12.0001C19 13.6569 18.3284 15.1569 17.2426 16.2427L15.8284 14.8285C16.5523 14.1046 17 13.1046 17 12.0001C17 10.896 16.5527 9.89643 15.8294 9.17265L17.2436 7.75842Z">
+                                </path>
+                            </svg></span> Power backup</li>
+                    <li class="amenitiy"><span class="am"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                class="amenity-icon" width="18" height="18" fill="currentColor">
+                                <path
+                                    d="M6 3H13C16.3137 3 19 5.68629 19 9C19 12.3137 16.3137 15 13 15H10V21H6V3ZM10 7V11H13C14.1046 11 15 10.1046 15 9C15 7.89543 14.1046 7 13 7H10Z">
+                                </path>
+                            </svg></span>Free parking</li>
+                </ul>
+            </div>
+
+            <!-- 
+            @for(item of details; track $index) {
+                <p>{{item.hotel_id}}</p>
+            } -->
+
+
+        </div>
+    </div>
+</section>

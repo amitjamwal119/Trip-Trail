@@ -1,0 +1,153 @@
+section.signup {
+  margin: 120px 0 40px 0;
+}
+
+.sign-outer {
+  /* height: 100dvh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.carousel-item {
+  width: 100%;
+}
+
+.sign-inner {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 10px 0 0 10px;
+  overflow: hidden;
+}
+
+img {
+  width: 100%;
+  height: 504px;
+}
+
+/* overley effect */
+.carousel-item::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #00000090;
+}
+
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+  border-radius: 50%;
+  background-color: grey;
+  position: absolute;
+}
+
+.sign {
+  display: flex;
+  justify-content: center;
+  align-items: streatch;
+  max-width: 800px;
+  width: 100%;
+  /* border: 1px solid grey; */
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 30px 90px;
+}
+
+.sign-box {
+  /* border: 1px solid grey; */
+  padding: 20px;
+  line-height: 2;
+  max-width: 385px;
+  width: 100%;
+  border-radius: 0 10px 10px 0;
+}
+
+p.sign-head {
+  text-align: center;
+  font-size: clamp(20px, 2.08vw, 30px);
+  font-weight: 600;
+}
+
+.signup-btn,
+input {
+  margin: 0;
+  font-family: "Poppins";
+  font-size: clamp(14px, 1.8vw, 18px);
+  line-height: 2;
+  width: 100%;
+  border-radius: 7px;
+  border: 1px solid grey;
+  padding: 2px 0;
+}
+
+input {
+  padding-left: 12px;
+}
+
+.signup-btn {
+  font-size: clamp(16px, 1.39vw, 20px);
+      font-family: "Poppins";
+  background-image: linear-gradient(#6652be, #573ec7);
+  color: #ffffff;
+  border: none;
+}
+label {
+  display: inline-block;
+  font-size: clamp(14px, 1.8vw, 18px);
+  font-family: "Poppins";
+}
+
+.log-para {
+      font-family: "Poppins";
+
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: 767px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .sign-outer {
+    margin: 92px 0;
+  }
+
+  .sign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 300px;
+    width: 100%;
+  }
+
+  .signup-btn,
+  input {
+    font-size: clamp(14px, 1.5vw, 16px);
+    border-radius: 5px;
+    border: 1px solid grey;
+    /* padding: 2px 0; */
+  }
+
+  label {
+    font-size: clamp(14px, 1.5vw, 16px);
+  }
+
+  section.signup {
+    margin: 0;
+  }
+
+  .sign-inner {
+    display: none;
+  }
+
+  .sign-box {
+    border-radius: 10px;
+  }
+
+  p.sign-head {
+    text-align: center;
+    font-size: 25px;
+  }
+}

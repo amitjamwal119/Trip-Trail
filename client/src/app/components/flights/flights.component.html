@@ -1,0 +1,114 @@
+<section class="flights">
+    <div class="booking-outer mx-3 p-3">
+        <h1 class="flights-head text-center my-5">Book Your Flight Today</h1>
+        <div class="bookings-inner d-flex justify-content-center gap-3 mb-5">
+            <label for="">Start from</label>
+            <select name="" class="flight-destination">
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Hydrabad">Hydrabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Pune">Pune</option>
+                <option value="Ahemdabad">Ahemdabad</option>
+            </select>
+
+            <label for="">Destination:</label>
+            <select name="" class="flight-destination">
+                <option value="Delhi">Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Hydrabad">Hydrabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Pune">Pune</option>
+                <option value="Ahemdabad">Ahemdabad</option>
+            </select>
+            <!-- <input type="text" name="" placeholder="from class="flight-destination"> -->
+            <!-- <input type="text" name="" placeholder="to" class="flight-destination"> -->
+
+            <input type="date" placeholder="" name="">
+            <input type="date" name="">
+
+            <button class="passengers" (click)="handlePassengers($event)">
+                <span class="total-travellers" value=""> {{totalTravellers}} {{travellers}}</span>
+            </button>
+            <div class="passenger-details p-3" *ngIf="isVisible">
+                <p class="details-title text-center">Passenger-details</p>
+
+                <div class="passenger-details-box d-flex justify-content-between mb-3">
+                    <div class="passenger-box">
+                        <p class="passenger-title">Adults</p>
+                        <p class="passenger-age">(18+ Years)</p>
+                    </div>
+                    <div class="passenger-total d-flex justify-content-between"><button class="negative"
+                            (click)="handleAdultDecrement()">-</button>
+                        <input type="text" disabled class="adult-display" name="" [value]="totalAdults"
+                            *ngIf="totalAdults">
+                        <button class="positive" (click)="handleAdultIncrement()">+</button>
+                    </div>
+                </div>
+
+
+                <div class="passenger-details-box d-flex justify-content-between mb-3">
+                    <div class="passenger-box">
+                        <p class="passenger-title">Children</p>
+                        <p class="passenger-age">(2-12 Years)</p>
+                    </div>
+                    <div class="passenger-total d-flex justify-content-between">
+                        <button class="negative" (click)="handleChildDecrement()">-</button>
+                        <input type="text" disabled class="children-display" name="" [value]="totalChildren"
+                            *ngIf="totalChildren >= 0">
+                        <button class="positive" (click)="handleChildIncrement()">+</button>
+                    </div>
+                </div>
+
+
+
+                <div class="passenger-details-box d-flex justify-content-between">
+                    <div class="passenger-box">
+                        <p class="passenger-title">Infants</p>
+                        <p class="passenger-age">(0-2 Years)</p>
+                    </div>
+                    <div class="passenger-total d-flex justify-content-between"><button class="negative"
+                            (click)="handleInfantsDecrement()">-</button>
+                        <input type="text" disabled class="infants-display" [value]="totalInfants"
+                            *ngIf="totalInfants >= 0">
+                        <button class="positive" (click)="handleInfantsIncrement()">+</button>
+                    </div>
+                </div>
+            </div>
+            <button class="search-btn" type="submit">Search</button>
+        </div>
+    </div>
+</section>
+
+
+<section class="flights-list">
+    <div class="container">
+        <div class="deals-outer">
+            <h1 class="deals-title text-center my-5">Best Deals</h1>
+            @for(flight of flights; track flight.flight_id) {
+
+            <!-- Jaipur to Mumbai -->
+            <div class="row mb-4 border-bottom">
+                <div
+                    class="col-lg-4 col-md-4 col-sm-12 d-flex justify-content-lg-start justify-content-md-start justify-content-sm-center align-items-center">
+                    <div class="deal-details-box">
+                        <p class="deal-title">{{flight.flight_route}}</p>
+                        <p class="deal-time">{{flight.flight_date}}</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 d-flex justify-content-center align-items-center">
+                    <div class="deal-price-box">
+                        <p class="center-txt">One way as low as <strong
+                                class="center-price">{{flight.flight_price}}</strong></p>
+                    </div>
+                </div>
+                <div
+                    class="col-lg-4 col-md-4 col-sm-12 d-flex justify-content-lg-end justify-content-md-end justify-content-sm-center align-items-center">
+                    <div class="book-now-box"><button class="booknow-btn mb-sm-3" (click) = getFlightDetails(flight)>BOOK NOW</button>
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</section>
